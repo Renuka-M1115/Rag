@@ -1,0 +1,6 @@
+rag-venv/
+__pycache__/
+.env
+*.log
+*.pdf
+chroma/

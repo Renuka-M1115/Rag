@@ -1,0 +1,8 @@
+semantic meaning of the text and are stored in a vector database.
+3. Vector Store / Database
+Vector databases such as FAISS, ChromaDB, Pinecone, or Weaviate are used to store and efficiently search
+embeddings based on similarity.
+4. Retrieval
+When a user asks a question, the query is converted into an embedding and compared against stored vectors to
+retrieve the most relevant text chunks.
+5. Gener
